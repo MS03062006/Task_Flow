@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskFlow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="bg"><i></i><i></i><i></i></div>
+<div class="shell">
+<aside id="side" class="glass" aria-label="Menu">
+<div class="brand"><span class="mark">✓</span><b>TaskFlow</b><button class="x" id="closeSide" aria-label="Close menu">✕</button></div>
+<nav class="navbox v" id="snav" aria-label="Pages"></nav>
+<div class="sfoot" id="sstat"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+<section class="hero glass"><div class="hl"><button class="burger" id="burger" aria-label="Open menu">☰</button><div><h1 id="hi"></h1><p id="date"></p></div></div>
+<div class="prog"><div class="pl"><span id="pl"></span><b id="pp"></b></div><div class="pbar"><i id="pf"></i></div></div></section>
+<nav id="tabs" class="tabs glass navbox" aria-label="Pages"></nav>
+<form id="composer" class="glass">
+<div class="tcrow"><input id="ti" placeholder="Add a task…  (press N)" maxlength="100" autocomplete="off" aria-label="Task title"><button class="btn main" id="go">Add task</button></div>
+<div class="opts"><div class="optin">
+<div class="fld"><span>When</span><div class="chips" id="dchips"><button type="button" class="chip" data-d="0">Today</button><button type="button" class="chip" data-d="1">Tomorrow</button><button type="button" class="chip" data-d="7">Next week</button><input type="date" id="da" aria-label="Pick a date"></div></div>
+<div class="fld"><span>Remind me at <small>(optional)</small></span><input type="time" id="tm" aria-label="Reminder time"></div>
+<div class="fld"><span>Priority</span><div class="chips" id="chips"><button type="button" class="chip high" data-pri="high">High</button><button type="button" class="chip medium on" data-pri="medium">Medium</button><button type="button" class="chip low" data-pri="low">Low</button></div></div>
+<button type="button" class="btn" id="cancel" hidden>Cancel editing</button>
+</div></div>
+</form>
+<div class="search glass"><input id="q" type="search" placeholder="Search your tasks…  ( / )" aria-label="Search"></div>
+<section id="view"></section>
+</div></div>
+<div id="menu" class="pop glass" role="menu" hidden><button role="menuitem" data-a="edit">✎ Edit task</button><button role="menuitem" data-a="tmr">→ Move to tomorrow</button><button role="menuitem" data-a="del" class="dng">🗑 Delete</button></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="app.js"></script></body></html>
